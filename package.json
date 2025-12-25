@@ -1,0 +1,36 @@
+{
+  "name": "claude-followthrough",
+  "version": "1.0.0",
+  "description": "Personal accountability system for Claude Code. Track promises, fix broken products, handle regulations.",
+  "author": "Nimble Books LLC",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/fredzannarbor/claude-followthrough-plugin"
+  },
+  "keywords": [
+    "claude-code",
+    "accountability",
+    "productivity",
+    "promises",
+    "commitments",
+    "tracking"
+  ],
+  "claude-code": {
+    "skills": [
+      "skills/followthrough/SKILL.md",
+      "skills/add/SKILL.md",
+      "skills/complete/SKILL.md",
+      "skills/abandon/SKILL.md",
+      "skills/types/SKILL.md",
+      "skills/add-type/SKILL.md",
+      "skills/stats/SKILL.md"
+    ]
+  },
+  "configuration": {
+    "dataDirectory": {
+      "description": "Where to store followthrough database",
+      "default": "~/.claude-followthrough"
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "name": "followthrough",
+  "description": "Personal accountability system to track promises, products to fix, and regulations. Features custom types, priority filtering, streaks, and daily nudges.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Nimble Books LLC"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/fredzannarbor/claude-followthrough-plugin"
+  },
+  "keywords": [
+    "accountability",
+    "productivity",
+    "promises",
+    "commitments",
+    "tracking",
+    "streaks"
+  ]
+}
